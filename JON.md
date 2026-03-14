@@ -1,0 +1,1 @@
+I'm behind Code Jowo Object Notation until now, Jowo Object Notation Build first 2025 until now and build with knowladge.
